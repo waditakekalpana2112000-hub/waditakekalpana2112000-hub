@@ -18,21 +18,21 @@ I am passionate about working with data, solving problems, and exploring AI-powe
 - **Generative AI:** RAG, LangChain, LangGraph
 - **Database:** Database Design, PostgreSQL
 
-### 💻 My Projects
+## 💻 My Projects
 
-1. **Google Play Store App Review – EDA**  
+1. [**Google Play Store App Review – EDA**](https://github.com/waditakekalpana2112000-hub/Google-Play-Store-App-Review-EDA)  
    Exploratory Data Analysis of Google Play Store app reviews using Python.
 
 2. **Interactive Power BI Dashboard – Google Play Store Analysis**  
    Cleaned and transformed Google Play Store data using Power Query and developed an interactive dashboard with DAX, KPI cards, slicers, and dynamic visualizations.
 
-3. **TATA AI Legal Document Intelligence**  
+3. [**TATA AI Legal Document Intelligence**](https://github.com/waditakekalpana2112000-hub/tata-ai-legal-document-intelligence)  
    A Generative AI project focused on legal document intelligence using RAG and LangGraph.
 
-4. **Python Core Concepts & Problem Solving**  
+4. [**Python Core Concepts & Problem Solving**](https://github.com/waditakekalpana2112000-hub/Python-Core-Concepts-Problem-Solving)  
    Python fundamentals and coding practice.
 
-5. **Flipkart Product Dissection – Database Design**  
+5. [**Flipkart Product Dissection – Database Design**](https://github.com/waditakekalpana2112000-hub/Flipkart-Product-Dissection-Database-Design)  
    Database design and ER modelling project.
 
 ### 🌱 Currently Learning
